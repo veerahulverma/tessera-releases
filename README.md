@@ -2,7 +2,7 @@
 
 Tessera is a desktop program for Windows and Mac. It gives you many separate browsers in one window, and does repeated work in them for you.
 
-**[Download the latest version](https://github.com/veerahulverma/tessera-releases/releases/latest)**
+**[Download the latest version](https://github.com/veerahulverma/tessera-releases/releases/latest)** · **[Documentation: every option explained](DOCUMENTATION.md)**
 
 ![The list of profiles. Each one is a browser of its own, with its connection, address and location](images/profiles.png)
 
@@ -242,5 +242,7 @@ Use it with your own accounts and data, and follow the rules of the websites you
 | Something else | **Settings, Activity** lists what happened |
 
 ---
+
+Every option is explained one by one in the **[documentation](DOCUMENTATION.md)**.
 
 This repository holds the finished program only. `latest.json` and `latest-mac.json` in each release are what Tessera reads to find updates.
